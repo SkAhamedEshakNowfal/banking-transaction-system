@@ -10,7 +10,7 @@ app = Flask(__name__)
 # Database configuration
 DB_HOST = os.environ.get('DB_HOST', '')
 DB_USER = os.environ.get('DB_USER', 'admin')
-DB_PASSWORD = os.environ.get('DB_PASSWORD', 'BankingApp2026!')
+DB_PASSWORD = os.environ.get('DB_PASSWORD', 'xxxxxxxx!')
 DB_NAME = os.environ.get('DB_NAME', 'bankingapp')
 
 # SNS configuration
